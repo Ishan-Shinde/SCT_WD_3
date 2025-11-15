@@ -1,0 +1,146 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #f0f4f8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  transition: background 0.3s;
+}
+
+.quiz-container {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  width: 100%;
+  max-width: 520px;
+  text-align: center;
+  transition: background 0.3s, color 0.3s;
+}
+
+.quiz-header h1 {
+  font-size: 30px;
+  color: #1e88e5;
+  margin-bottom: 12px;
+  transition: color 0.3s;
+}
+
+.quiz-header p {
+  font-size: 16px;
+  color: #555555;
+  transition: color 0.3s;
+}
+
+#theme-toggle {
+  margin-bottom: 20px;
+  padding: 10px 16px;
+  font-size: 14px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #1e88e5;
+  color: #ffffff;
+  transition: background 0.3s, color 0.3s;
+}
+
+#theme-toggle:hover {
+  background: #1565c0;
+}
+
+#quiz-box {
+  margin-bottom: 20px;
+}
+
+.question {
+  margin-bottom: 18px;
+  text-align: left;
+}
+
+.question label {
+  cursor: pointer;
+  display: block;
+  margin-bottom: 6px;
+}
+
+.question input[type="radio"],
+.question input[type="checkbox"] {
+  margin-right: 10px;
+}
+
+#submit-btn,
+#next-btn {
+  padding: 10px 22px;
+  font-size: 16px;
+  background: #43a047;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+  margin: 5px;
+}
+
+#submit-btn:hover,
+#next-btn:hover {
+  background: #2e7d32;
+}
+
+#result-box {
+  margin-top: 20px;
+  font-weight: bold;
+  text-align: center;
+  color: #1e88e5;
+}
+
+.progress-bar-container {
+  width: 100%;
+  height: 10px;
+  background: #e0e0e0;
+  border-radius: 5px;
+  margin-bottom: 20px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  height: 100%;
+  width: 0%;
+  background: #43a047;
+  border-radius: 5px;
+  transition: width 0.3s;
+}
+
+body.dark {
+  background: #1b1b2f;
+}
+
+body.dark .quiz-container {
+  background: #2c2c3e;
+  color: #eeeeee;
+}
+
+body.dark #theme-toggle,
+body.dark #submit-btn,
+body.dark #next-btn {
+  background: #616161;
+  color: #ffffff;
+}
+
+body.dark #theme-toggle:hover,
+body.dark #submit-btn:hover,
+body.dark #next-btn:hover {
+  background: #757575;
+}
+
+body.dark .quiz-header h1 {
+  color: #4fc3f7;
+}
+
+body.dark .quiz-header p {
+  color: #cccccc;
+}
+
+body.dark #result-box {
+  color: #4fc3f7;
+}

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiz Game</title>
+  <link rel="stylesheet" href="styles.css" />
+  
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+</head>
+
+<body>
+  <div class="quiz-container">
+    <header class="quiz-header">
+      <h1>🧠 Quiz Game Challenge</h1>
+      <p>Test your knowledge across multiple topics — from programming to web development. This quiz includes
+        single-choice, multi-select, and fill-in-the-blank questions. Ready to level up?</p>
+    </header>
+
+   
+    <button id="theme-toggle" aria-label="Toggle Light/Dark Theme">Toggle Theme</button>
+
+   
+    <div class="progress-bar-container">
+      <div id="progress-bar" class="progress-bar"></div>
+    </div>
+
+    
+    <main id="quiz-box" role="region" aria-live="polite"></main>
+
+   
+    <div class="button-group">
+      <button id="submit-btn" aria-label="Submit your answer">Submit Answer</button>
+      <button id="next-btn" aria-label="Go to next question" style="display:none;">Next Question</button>
+    </div>
+
+    
+    <section id="result-box" aria-live="polite"></section>
+  </div>
+
+  
+  <script src="script.js" defer></script>
+</body>
+
+</html>
